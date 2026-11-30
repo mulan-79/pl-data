@@ -1,5 +1,5 @@
 {
-  "run_at": "2026-11-23 06:23:15",
+  "run_at": "2026-11-30 05:20:43",
   "mode": "전 종목",
   "periods": [
     {
@@ -30,7 +30,7 @@
       "balanceFail": 0,
       "gpFail": 0,
       "lineMissing": 39,
-      "noData": 45,
+      "noData": 44,
       "cfs": 0
     },
     {
@@ -49,11 +49,11 @@
       "action": "fetched",
       "requested": 181,
       "rateLimitedMissed": 0,
-      "balanceFail": 6,
+      "balanceFail": 8,
       "gpFail": 3,
       "lineMissing": 47,
-      "noData": 91,
-      "cfs": 5
+      "noData": 79,
+      "cfs": 10
     }
   ]
 }
