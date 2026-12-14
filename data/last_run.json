@@ -1,5 +1,5 @@
 {
-  "run_at": "2026-12-07 05:08:40",
+  "run_at": "2026-12-14 11:44:56",
   "mode": "전 종목",
   "periods": [
     {
@@ -25,7 +25,7 @@
     {
       "period": "2026_Q1",
       "action": "fetched",
-      "requested": 151,
+      "requested": 149,
       "rateLimitedMissed": 0,
       "balanceFail": 0,
       "gpFail": 0,
@@ -47,7 +47,7 @@
     {
       "period": "2026_Q3",
       "action": "fetched",
-      "requested": 169,
+      "requested": 159,
       "rateLimitedMissed": 0,
       "balanceFail": 8,
       "gpFail": 3,
